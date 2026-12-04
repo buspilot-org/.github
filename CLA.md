@@ -2,11 +2,13 @@
 
 Version 1.0
 
+Changes to this agreement get a new version number. The version you sign is the one shown by the CLA Assistant check.
+
 Thank you for contributing to Buspilot. This agreement explains the rights you give us when you send a contribution. It does not take away your rights to your own work: you keep the copyright in what you contribute.
 
 The agreement is between you and **Karida 合同会社** ("Karida", "we"), which develops and runs Buspilot.
 
-You accept it by signing it through the CLA Assistant check on your first pull request. It then applies to all your Contributions to any repository of the `buspilot-org` GitHub organization.
+You accept it by signing it through the CLA Assistant check on your first pull request. It then applies to all your Contributions to Buspilot projects maintained by Karida, such as the repositories of the `buspilot-org` GitHub organization.
 
 ## 1. Definitions
 
@@ -18,17 +20,19 @@ You accept it by signing it through the CLA Assistant check on your first pull r
 
 You grant Karida, and everyone who receives software distributed by Karida, a perpetual, worldwide, non-exclusive, free of charge, royalty-free and irrevocable licence to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense and distribute your Contributions and such derivative works.
 
-This licence includes the right for Karida to distribute your Contributions **under licence terms other than the one the project uses at the time you contribute**, including other open source licences and commercial licences.
+This licence includes the right for Karida to distribute your Contributions **under licence terms other than those the project uses at the time you contribute**, including other open source licences and commercial licences.
 
 ## 3. Patent licence
 
-You grant Karida, and everyone who receives software distributed by Karida, a perpetual, worldwide, non-exclusive, free of charge, royalty-free and irrevocable (except as stated in this section) patent licence to make, have made, use, offer to sell, sell, import and otherwise transfer your Contributions. This licence covers only the patent claims that you can license and that are necessarily infringed by your Contribution alone or by its combination with the project to which you Submitted it.
+You grant Karida, and everyone who receives software distributed by Karida, a perpetual, worldwide, non-exclusive, free of charge, royalty-free and irrevocable (except as stated in this section) patent licence to make, have made, use, offer to sell, sell, import and otherwise transfer your Contributions and the projects and derivative works that contain them. This licence covers only the patent claims that you can license and that are necessarily infringed by your Contribution alone or by its combination with the project to which you Submitted it.
 
 If anyone starts patent litigation against you or any other entity (including a cross-claim or counterclaim in a lawsuit) claiming that your Contribution, or the project to which you contributed, infringes a patent, then the patent licences that you granted to that person or entity under this agreement for that Contribution end on the date the litigation is filed.
 
 ## 4. What you keep
 
 You keep all right, title and interest in your Contributions. You may use them for any purpose, including in other projects and under other licences. Nothing in this agreement transfers your copyright to Karida.
+
+To the extent permitted by law, you agree not to exercise your moral rights (著作者人格権, such as the right to the integrity of the work and the right to be named) against Karida or anyone who receives software distributed by Karida. Your name stays in the project's history, for example in the git log.
 
 ## 5. What you confirm
 
@@ -49,13 +53,17 @@ Karida is not obliged to accept or use any Contribution.
 
 ## 7. Our commitment
 
-Every Contribution that Karida includes in a project stays available under an open source licence approved by the Open Source Initiative in at least the version of the project in which it was first included. This is already true for the projects licensed under the GNU Affero General Public License v3.0.
+For every Contribution that Karida includes in a project, the version of the project in which it was first included is released under an open source licence approved by the Open Source Initiative. Karida will not withdraw that licence: anyone may keep using that version under it. Later versions may be released under other licences.
 
 ## 8. Contributing on behalf of a company
 
 This agreement is for individuals. If you contribute as part of your job and your company wants to sign for all its employees, open an issue in the repository you want to contribute to and we will arrange a corporate agreement.
 
-## 9. Governing law and language
+## 9. Transfer
+
+Karida may assign or transfer this agreement and the licences in it to a successor or an affiliate, for example if the Buspilot business moves to another company.
+
+## 10. Governing law and language
 
 This agreement is governed by the laws of Japan. The court with jurisdiction over Karida's registered office has exclusive jurisdiction for the first instance.
 
